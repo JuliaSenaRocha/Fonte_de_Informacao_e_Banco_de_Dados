@@ -10,14 +10,15 @@ https://github.com/JuliaSenaRocha/Fonte_de_Informacao_e_Banco_de_Dados/blob/main
 <img width="1544" height="633" alt="image" src="https://github.com/user-attachments/assets/e1a47b65-470b-4319-a1f7-7f7968cd45ac" />
 
 # Dashboard – Investimentos Captados (SEADE)
-https://github.com/JuliaSenaRocha/Fonte_de_Informacao_e_Banco_de_Dados/blob/main/Investimentos%20(1).pbix
-<img width="1430" height="783" alt="image" src="https://github.com/user-attachments/assets/77990480-5eed-4de2-afea-795a9f0c302f" />
-
 Descrição da atividade
 
 Nesta atividade, foi desenvolvido um relatório interativo (Dashboard) utilizando o Power BI, com base no conjunto de dados Investimentos Captados, disponibilizado pela Fundação Sistema Estadual de Análise de Dados (SEADE).
 
 O objetivo foi organizar, analisar e apresentar informações sobre os investimentos captados, permitindo visualizar sua distribuição geográfica e identificar os setores econômicos envolvidos.
+
+
+https://github.com/JuliaSenaRocha/Fonte_de_Informacao_e_Banco_de_Dados/blob/main/Investimentos%20(1).pbix
+<img width="1430" height="783" alt="image" src="https://github.com/user-attachments/assets/77990480-5eed-4de2-afea-795a9f0c302f" />
 
 
 # Análise de Dados – Nupcialidade (SEADE)
