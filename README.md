@@ -1,6 +1,12 @@
 # Fonte_de_Informacao_e_Banco_de_Dados
 Atividades desenvolvidas durante o 1°Semestre da faculdade de GPI (Gestão da Produção Industrial) FATEC-SJC, Referente a matéria FIBD (Fonte de Informação e Banco de Dados).
 
+# Gráfico de regressão linear utilizando python
+
+📌 Nesta atividade, concluída no dia 15/05/2026, utilizamos o google colab para construção de uma regressão linear utilizando a linguagem de programação python.
+
+🔴Arquivo pode ser encontrado como
+<img width="1544" height="633" alt="image" src="https://github.com/user-attachments/assets/e1a47b65-470b-4319-a1f7-7f7968cd45ac" />
 
 # Dashboard – Investimentos Captados (SEADE)
 https://github.com/JuliaSenaRocha/Fonte_de_Informacao_e_Banco_de_Dados/blob/main/Investimentos%20(1).pbix
