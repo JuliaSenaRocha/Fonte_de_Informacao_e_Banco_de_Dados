@@ -1,5 +1,8 @@
 # Fonte_de_Informacao_e_Banco_de_Dados
 Atividades desenvolvidas durante o 1°Semestre da faculdade de GPI (Gestão da Produção Industrial) FATEC-SJC, Referente a matéria FIBD (Fonte de Informação e Banco de Dados).
+# 📊 Certificado de Conclusão – Curso de Power BI
+Este repositório contém meu certificado de conclusão do curso de Power BI, no qual desenvolvi conhecimentos e habilidades em análise e visualização de dados, criação de dashboards interativos, tratamento de dados e elaboração de relatórios.
+<img width="352" height="241" alt="image" src="https://github.com/user-attachments/assets/05d73117-4acb-4ee5-9bb5-267d8991965e" />
 
 # Gráfico de regressão linear utilizando python
 
