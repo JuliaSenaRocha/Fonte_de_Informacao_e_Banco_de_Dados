@@ -1,5 +1,13 @@
 # Fonte_de_Informacao_e_Banco_de_Dados
 Atividades desenvolvidas durante o 1°Semestre da faculdade de GPI (Gestão da Produção Industrial) FATEC-SJC, Referente a matéria FIBD (Fonte de Informação e Banco de Dados).
+# Mapeamento das Empresas Multimodais por UF
+Dashboard em Power BI com dados da ANTT de empresas multimodais (CARGAS). O mapa mostra a distribuição das empresas pelo Brasil e, ao clicar na bandeira do estado na lateral, o mapa dá foco e filtra só as empresas daquele estado. (Aula Online)
+<img width="1524" height="848" alt="image" src="https://github.com/user-attachments/assets/0080084d-e76d-4980-a5f3-a5c4b5fa2614" />
+
+# Comparação da Expectativa de Vida entre Países – 2023
+Este dashboard apresenta uma comparação da expectativa de vida de dez países no ano de 2023. Nele, podemos observar os países com maior e menor expectativa de vida, além da média entre todos eles. Os gráficos e a tabela ajudam a visualizar e comparar os resultados de forma simples, facilitando o entendimento das diferenças entre os países.
+<img width="978" height="531" alt="image" src="https://github.com/user-attachments/assets/342bf882-903a-416f-9c7c-61ec2204325e" />
+
 # Gráfico de regressão linear utilizando python
 
 📌 Nesta atividade, concluída no dia 15/05/2026, utilizamos o google colab para construção de uma regressão linear utilizando a linguagem de programação python carregamos o data frame utilizando gemini após isso plotamos um grafico de gressão linear e correlação de consumo entre dias de semana e fim de semana.
