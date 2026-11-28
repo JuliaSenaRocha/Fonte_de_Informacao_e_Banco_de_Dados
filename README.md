@@ -1,5 +1,11 @@
 # Fonte_de_Informacao_e_Banco_de_Dados
 Atividades desenvolvidas durante o 1°Semestre da faculdade de GPI (Gestão da Produção Industrial) FATEC-SJC, Referente a matéria FIBD (Fonte de Informação e Banco de Dados).
+# Gráfico de regressão linear utilizando python
+
+📌 Nesta atividade, concluída no dia 15/05/2026, utilizamos o google colab para construção de uma regressão linear utilizando a linguagem de programação python carregamos o data frame utilizando gemini após isso plotamos um grafico de gressão linear e correlação de consumo entre dias de semana e fim de semana.
+<img width="932" height="541" alt="image" src="https://github.com/user-attachments/assets/be5daa3d-a7a4-431d-920a-31dbd9435b54" />
+<img width="872" height="386" alt="image" src="https://github.com/user-attachments/assets/99870000-86d1-418d-84fd-78414555eeee" />
+
 # 📊 Certificado de Conclusão – Curso de Power BI
 Este repositório contém meu certificado de conclusão do curso de Power BI, no qual desenvolvi conhecimentos e habilidades em análise e visualização de dados, criação de dashboards interativos, tratamento de dados e elaboração de relatórios.
 <img width="352" height="241" alt="image" src="https://github.com/user-attachments/assets/05d73117-4acb-4ee5-9bb5-267d8991965e" />
